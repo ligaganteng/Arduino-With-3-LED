@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "author": "Liga Haddaf",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 106.2, "left": -0.6, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -109.2,
+      "left": 109.4,
+      "attrs": { "color": "limegreen" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -109.2,
+      "left": 147.8,
+      "attrs": { "color": "yellow" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": -109.2,
+      "left": 186.2,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 24,
+      "left": 181.85,
+      "rotate": 90,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 24,
+      "left": 143.45,
+      "rotate": 90,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 24,
+      "left": 105.05,
+      "rotate": 90,
+      "attrs": { "value": "1000" }
+    }
+  ],
+  "connections": [
+    [ "led3:A", "r1:1", "red", [ "v0" ] ],
+    [ "r1:2", "uno:8", "red", [ "h-19.2", "v56.4" ] ],
+    [ "led2:A", "r2:1", "yellow", [ "v0" ] ],
+    [ "r2:2", "uno:9", "yellow", [ "h0" ] ],
+    [ "led1:A", "r3:1", "green", [ "v0" ] ],
+    [ "r3:2", "uno:10", "green", [ "h0" ] ],
+    [ "led1:C", "uno:GND.1", "black", [ "v19.2", "h-57.2", "v163.2" ] ],
+    [ "led2:C", "uno:GND.1", "black", [ "v38.4", "h-86", "v144" ] ],
+    [ "led3:C", "uno:GND.1", "black", [ "v48", "h-105.2", "v134.4" ] ]
+  ],
+  "dependencies": {}
+}
